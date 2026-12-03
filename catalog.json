@@ -1,5 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:33:35.559Z",
-  "savers": []
+  "generatedAt": "2026-12-03T14:16:28.933Z",
+  "savers": [
+    {
+      "id": "clawd-space",
+      "name": "Clawd Space",
+      "summary": "I Clawd di Claude Code piovono come meteore attorno al James Webb, mentre Claude lavora in background.",
+      "author": {
+        "name": "Simone Vendramini",
+        "github": "SimoVendraYellow"
+      },
+      "version": "1.0.0",
+      "bundleName": "ScreenISO-clawd-space",
+      "bundleIdentifier": "it.yellowtech.screeniso.community.clawd-space",
+      "archiveURL": "https://github.com/mbilo126/screeniso-savers/releases/download/clawd-space-v1.0.0/ScreenISO-clawd-space.zip",
+      "archiveSHA256": "22f4e8a01388d3724b15fd904d0fd825a7227e1f0b4743e56e45ff95287f099e",
+      "previewURL": "https://github.com/mbilo126/screeniso-savers/releases/download/clawd-space-v1.0.0/clawd-space.mp4",
+      "posterTime": 4,
+      "publishedAt": "2026-12-03T14:15:51.546Z",
+      "updatedAt": "2026-12-03T14:15:51.546Z"
+    }
+  ]
 }
