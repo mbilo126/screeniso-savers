@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T16:46:56.892Z",
+  "generatedAt": "2026-12-09T09:19:49.659Z",
   "savers": [
+    {
+      "id": "babbo-claude",
+      "name": "Babbo Claude",
+      "summary": "Claude fa Babbo Natale e guida la slitta nella notte di neve, trainata dalle renne ChatGPT, Gemini, Grok, Qwen e DeepSeek.",
+      "author": {
+        "name": "Niccolò Asti",
+        "github": "niccoloasti"
+      },
+      "version": "1.0.0",
+      "bundleName": "ScreenISO-babbo-claude",
+      "bundleIdentifier": "it.yellowtech.screeniso.community.babbo-claude",
+      "archiveURL": "https://github.com/mbilo126/screeniso-savers/releases/download/babbo-claude-v1.0.0/ScreenISO-babbo-claude.zip",
+      "archiveSHA256": "39ee4fdde81e8f487fd7057a5567ece9b1eac8e4d14a3cae9820be53c19a307b",
+      "previewURL": "https://github.com/mbilo126/screeniso-savers/releases/download/babbo-claude-v1.0.0/babbo-claude.mp4",
+      "posterTime": 4,
+      "publishedAt": "2026-12-09T09:19:02.241Z",
+      "updatedAt": "2026-12-09T09:19:02.241Z"
+    },
     {
       "id": "clawd-space",
       "name": "Clawd Space",
