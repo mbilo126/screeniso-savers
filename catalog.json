@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T14:34:03.284Z",
+  "generatedAt": "2026-12-09T18:08:30.027Z",
   "savers": [
     {
       "id": "babbo-claude",
@@ -41,20 +41,20 @@
     {
       "id": "rinascimenclaude",
       "name": "Rinascimenclaude",
-      "summary": "Uno schizzo alla Leonardo: la stella di Claude gira e, con cinghia e rocchetto, muove la ruota di Yellow Tech.",
+      "summary": "Uno schizzo alla Leonardo: l'ingranaggio di Claude muove camme, aste e un braccio che disegna il logo di Yellow Tech.",
       "author": {
         "name": "Simone Vendramini",
         "github": "SimoVendraYellow"
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "bundleName": "ScreenISO-rinascimenclaude",
       "bundleIdentifier": "it.yellowtech.screeniso.community.rinascimenclaude",
-      "archiveURL": "https://github.com/mbilo126/screeniso-savers/releases/download/rinascimenclaude-v1.0.0/ScreenISO-rinascimenclaude.zip",
-      "archiveSHA256": "edad53c1642163eceb8d05b14120cbbdf98621a9cbfe57ce506dc04a2b8862ef",
-      "previewURL": "https://github.com/mbilo126/screeniso-savers/releases/download/rinascimenclaude-v1.0.0/rinascimenclaude.mp4",
-      "posterTime": 5,
-      "publishedAt": "2026-12-09T14:33:17.220Z",
-      "updatedAt": "2026-12-09T14:33:17.220Z"
+      "archiveURL": "https://github.com/mbilo126/screeniso-savers/releases/download/rinascimenclaude-v1.1.0/ScreenISO-rinascimenclaude.zip",
+      "archiveSHA256": "cf47c65ec8fffe564f59a100749f42b455eda8ef2920dd599421d2baf959c3f3",
+      "previewURL": "https://github.com/mbilo126/screeniso-savers/releases/download/rinascimenclaude-v1.1.0/rinascimenclaude.mp4",
+      "posterTime": 9,
+      "publishedAt": "2026-12-09T14:34:01.000Z",
+      "updatedAt": "2026-12-09T18:07:45.783Z"
     }
   ]
 }
